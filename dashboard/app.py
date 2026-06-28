@@ -94,6 +94,12 @@ def render_trend_section(trends, label):
 # ── Sidebar ─────────────────────────────────────────────────────────────────
 with st.sidebar:
     st.header("🔭 WTO AI Observatory")
+    if st.button("⬇️ Fetch new articles", type="primary"):
+        with st.spinner("Fetching articles from all sources…"):
+            from ingestion.sources import run_all
+            n = run_all()
+        st.success(f"Done — {n} new articles ingested.")
+        st.rerun()
     if st.button("🔄 Refresh profiler"):
         reset_profiler()
         st.success("Audience profiler reset.")
