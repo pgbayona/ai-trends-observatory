@@ -1,0 +1,39 @@
+# Database
+data/observatory.db
+data/*.db
+
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc scripts
+check_articles.py
+check_hn.py
+cleanup.py
+fetch_new_sources.py
+refetch_hn.py

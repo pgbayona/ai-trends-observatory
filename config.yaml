@@ -1,0 +1,586 @@
+sources:
+  rss:
+    # ── AI Newsletters ─────────────────────────────────────────────────────────
+    - name: TLDR AI
+      url: https://tldr.tech/api/rss/ai
+      type: newsletter
+
+    - name: Import AI
+      url: https://importai.substack.com/feed
+      type: newsletter
+
+    - name: The Gradient
+      url: https://thegradient.pub/rss/
+      type: newsletter
+
+    - name: AI Snake Oil
+      url: https://aisnakeoil.substack.com/feed
+      type: newsletter
+
+    - name: CO/AI
+      url: https://getcoai.com/feed/
+      type: newsletter
+      ai_filter: false
+
+    - name: Ben's Bites
+      url: https://bensbites.com/feed
+      type: newsletter
+      ai_filter: false
+
+    - name: MIT Tech Review
+      url: https://www.technologyreview.com/feed/
+      type: newsletter
+
+    - name: Politico EU Digital Bridge
+      url: https://www.politico.eu/newsletter/digital-bridge/rss
+      type: newsletter
+
+    # ── Legal Tech ────────────────────────────────────────────────────────────
+    - name: Artificial Lawyer
+      url: https://www.artificiallawyer.com/feed/
+      type: analysis
+
+
+    # ── AI Company Blogs ──────────────────────────────────────────────────────
+    - name: OpenAI Blog
+      url: https://openai.com/blog/rss.xml
+      type: newsletter
+      ai_filter: false
+
+    - name: Google AI Blog
+      url: https://blog.google/technology/ai/rss/
+      type: newsletter
+      ai_filter: false
+
+    # ── Data & Developer ──────────────────────────────────────────────────────
+    - name: Towards Data Science
+      url: https://towardsdatascience.com/feed
+      type: newsletter
+      ai_filter: true
+
+    - name: SeattleDataGuy
+      url: https://seattledataguy.substack.com/feed
+      type: newsletter
+      ai_filter: true
+
+    - name: Data Engineering Weekly
+      url: https://www.dataengineeringweekly.com/feed
+      type: newsletter
+      ai_filter: true
+
+    - name: Databricks Blog
+      url: https://www.databricks.com/feed
+      type: analysis
+      ai_filter: true
+
+    # ── Policy & Analysis ──────────────────────────────────────────────────────
+    - name: VoxEU (CEPR)
+      url: https://cepr.org/rss/vox-content
+      type: analysis
+      ai_filter: true
+
+    - name: EU Commission AI
+      url: https://digital-strategy.ec.europa.eu/en/rss.xml
+      type: analysis
+
+    - name: AI Now Institute
+      url: https://ainowinstitute.org/feed
+      type: analysis
+
+    - name: AI Policy Exchange
+      url: https://aipolicyexchange.org/feed
+      type: analysis
+
+    - name: EU AI Act Blog
+      url: https://artificialintelligenceact.eu/feed
+      type: analysis
+
+    # ── Global South / Development ────────────────────────────────────────────
+    - name: Rest of World
+      url: https://restofworld.org/feed/
+      type: international
+      ai_filter: true
+
+    - name: The Africa Report
+      url: https://www.theafricareport.com/feed/
+      type: international
+      ai_filter: true
+
+    - name: Access Now
+      url: https://www.accessnow.org/feed/
+      type: analysis
+      ai_filter: true
+
+
+    - name: Partnership on AI
+      url: https://partnershiponai.org/feed/
+      type: analysis
+      ai_filter: false
+
+    # ── International News ────────────────────────────────────────────────────
+    - name: Project Syndicate
+      url: https://www.project-syndicate.org/rss
+      type: international
+
+    - name: Politico Tech
+      url: https://rss.politico.com/technology.xml
+      type: international
+      ai_filter: true
+
+
+  web_scrape: []
+
+  international_rss: []
+
+  hackernews:
+    max_items: 200
+    lookback_days: 30
+    keywords:
+      - AI
+      - machine learning
+      - LLM
+      - artificial intelligence
+      - regulation
+      - trade
+      - governance
+
+
+# ── Audience taxonomy (4 professional profiles) ───────────────────────────────
+audiences:
+  economists:
+    allowed_sources:
+      - VoxEU (CEPR)
+      - Project Syndicate
+      - CO/AI
+      - Ben's Bites
+      - MIT Tech Review
+      - EU Commission AI
+      - AI Now Institute
+      - AI Policy Exchange
+      - Access Now
+
+      - Partnership on AI
+      - Politico Tech
+      - Politico EU Digital Bridge
+      - Import AI
+      - TLDR AI
+      - Rest of World
+      - The Africa Report
+      - Hacker News
+    keywords:
+      - econometrics
+      - GDP
+      - inflation
+      - monetary policy
+      - fiscal policy
+      - labor market
+      - labour market
+      - unemployment
+      - jobs
+      - layoffs
+      - hiring
+      - employment
+      - workers
+      - workforce
+      - wages
+      - wage
+      - economic growth
+      - economic impact
+      - economy
+      - economic
+      - recession
+      - investment
+      - tariff
+      - tariffs
+      - forecasting
+      - economic modeling
+      - causal inference
+      - productivity
+      - trade
+      - supply chain
+      - financial market
+      - stock market
+      - central bank
+      - mechanism design
+      - auction
+      - behavioral economics
+      - macroeconomics
+      - microeconomics
+      - input-output
+      - market design
+      - nowcasting
+      - economic forecast
+      - poverty
+      - inequality
+      - wealth
+      - digital trade
+      - WTO
+      - trade policy
+      - international trade
+      - automation
+      - market concentration
+      - market power
+      - digital economy
+      - ChatGPT
+      - Claude
+      - Fable
+      - Gemini
+      - GPT-4
+      - GPT-5
+      - DeepSeek
+      - foundation model
+      - frontier model
+      - AI capabilities
+      - model release
+    weight: 1.0
+
+  data:
+    allowed_sources:
+      - Towards Data Science
+      - SeattleDataGuy
+      - Data Engineering Weekly
+      - Databricks Blog
+      - OpenAI Blog
+      - Google AI Blog
+      - Import AI
+      - The Gradient
+      - AI Snake Oil
+      - Ben's Bites
+      - TLDR AI
+      - MIT Tech Review
+      - Hacker News
+    keywords:
+      - data science
+      - data engineering
+      - data analyst
+      - data pipeline
+      - ETL
+      - SQL
+      - database
+      - data visualization
+      - business intelligence
+      - machine learning engineering
+      - feature engineering
+      - model deployment
+      - MLOps
+      - Bayesian
+      - MCMC
+      - hypothesis testing
+      - regression
+      - time series
+      - survival analysis
+      - propensity score
+      - A/B testing
+      - experimental design
+      - sampling
+      - confidence interval
+      - p-value
+      - random forest
+      - gradient boosting
+      - cross-validation
+      - feature selection
+      - dimensionality reduction
+      - probabilistic
+      - inference
+      - estimation
+      - uncertainty quantification
+      - causal inference
+      - synthetic control
+      - difference-in-differences
+      - large language model
+      - LLM
+      - foundation model
+      - generative AI
+      - ChatGPT
+      - Claude
+      - Fable
+      - Gemini
+      - GPT-4
+      - GPT-5
+      - Llama
+      - Mistral
+      - DeepSeek
+      - Grok
+      - fine-tuning
+      - RAG
+      - embeddings
+      - AI agent
+      - agentic
+      - multimodal
+      - open source model
+      - model benchmark
+      - model release
+    weight: 1.0
+
+  international:
+    allowed_sources:
+      - Project Syndicate
+      - CO/AI
+      - Politico Tech
+      - Politico EU Digital Bridge
+      - Rest of World
+      - The Africa Report
+      - EU Commission AI
+      - Access Now
+      - Partnership on AI
+      - MIT Tech Review
+      - Hacker News
+    keywords:
+      - international trade
+      - trade policy
+      - WTO
+      - tariffs
+      - sanctions
+      - geopolitics
+      - foreign policy
+      - diplomacy
+      - multilateral
+      - bilateral
+      - treaty
+      - international law
+      - jurisdiction
+      - cross-border
+      - sovereignty
+      - international relations
+      - global governance
+      - United Nations
+      - G7
+      - G20
+      - OECD
+      - IMF
+      - World Bank
+      - export controls
+      - technology transfer
+      - digital economy
+      - data localization
+      - AI governance
+      - global AI
+      - tech sovereignty
+      - digital trade
+      - trade agreement
+      - free trade
+      - protectionism
+      - supply chain
+      - geopolitical
+      - national security
+      - strategic competition
+      - AI race
+      - chip export
+      - semiconductor
+      - transatlantic
+      - indo-pacific
+      - ChatGPT
+      - Claude
+      - Fable
+      - Gemini
+      - GPT-4
+      - GPT-5
+      - DeepSeek
+      - Llama
+      - foundation model
+      - frontier model
+      - AI capabilities
+      - model release
+    weight: 1.0
+
+  lawyers:
+    allowed_sources:
+      - Artificial Lawyer
+      - EU AI Act Blog
+      - AI Policy Exchange
+      - AI Now Institute
+      - EU Commission AI
+      - Politico Tech
+      - Politico EU Digital Bridge
+      - MIT Tech Review
+      - Hacker News
+    keywords:
+      - regulation
+      - compliance
+      - GDPR
+      - EU AI Act
+      - liability
+      - intellectual property
+      - copyright
+      - patent
+      - privacy
+      - data protection
+      - ethics
+      - bias
+      - fairness
+      - accountability
+      - transparency
+      - legal tech
+      - contract
+      - legislation
+      - policy
+      - governance
+      - antitrust
+      - competition law
+      - court
+      - lawsuit
+      - legal framework
+      - AI Act
+      - risk assessment
+    weight: 1.0
+
+
+ai_filter:
+  keywords:
+    # ── Core AI ───────────────────────────────────────────────────────────────
+    - artificial intelligence
+    - " AI "
+    - " AI,"
+    - " AI."
+    - "(AI)"
+    - machine learning
+    - deep learning
+    - neural network
+    - large language model
+    - language model
+    - generative AI
+    - foundation model
+    - transformer model
+    - reinforcement learning
+    - natural language processing
+    - computer vision
+    - LLM
+    - GPT
+    - ChatGPT
+    - Claude
+    - Gemini
+    - Copilot
+    - OpenAI
+    - Anthropic
+    - DeepMind
+    - DeepSeek
+    - Grok
+    - xAI
+    - chatbot
+    - diffusion model
+    - agentic
+    - " agent "
+    - multimodal
+    - retrieval-augmented
+    - fine-tuning
+    - RLHF
+    - embedding
+    - vector database
+    # ── Data Science & Engineering ────────────────────────────────────────────
+    - data science
+    - data engineering
+    - data analytics
+    - data pipeline
+    - data warehouse
+    - MLOps
+    - machine learning engineer
+    - feature engineering
+    - model deployment
+    - model training
+    - Databricks
+    - Snowflake
+    - Apache Spark
+    - dbt
+    - Jupyter
+    - pandas
+    - big data
+    - data infrastructure
+    - data platform
+    - analytics engineering
+    - business intelligence
+    # ── Emerging Technologies ─────────────────────────────────────────────────
+    - quantum computing
+    - robotics
+    - autonomous
+    - automation
+    - algorithm
+    - predictive model
+    - edge computing
+    - semiconductor
+    # ── Policy & Governance ───────────────────────────────────────────────────
+    - AI regulation
+    - AI policy
+    - AI governance
+    - AI ethics
+    - AI safety
+    - AI Act
+    - AI race
+    - AI chip
+    - AI tool
+    - AI system
+    - AI model
+    - AI trade
+    - tech policy
+    - digital economy
+    - digital trade
+    - digital services
+    - export controls
+    # ── Digital trade & tech policy (for sources like VoxEU) ─────────────────
+    - digital trade
+    - data localization
+    - data sovereignty
+    - data governance
+    - platform economy
+    - tech sovereignty
+    - chip ban
+    - intellectual property
+    - copyright infringement
+    - digital divide
+    - AI productivity
+    - AI jobs
+    - AI labour
+    - AI workforce
+    - AI automation
+    - AI inequality
+
+lookback_days: 30
+
+news_trend_topics:
+  - name: Trade Policy
+    keywords: [WTO, trade policy, trade agreement, trade war, tariff, trade negotiation, protectionism, trade dispute, trade barrier, trade rules, trade deal, trade talks, GATS, plurilateral, trade regime, trade reform, trade restriction]
+  - name: Market Access
+    keywords: [market access, digital goods, AI products, non-tariff barrier, export control, chip export, semiconductor export, import restriction, digital market, trade restriction, market entry, product standard, conformity assessment, technical barrier]
+  - name: Intellectual Property
+    keywords: [copyright, patent, intellectual property, IP, WIPO, training data, AI-generated, licensing, fair use, authorship, trade secret, IP rights, IP protection, IP infringement, generative AI copyright, synthetic data]
+  - name: Digital Trade
+    keywords: [digital trade, e-commerce, cross-border data, data localization, digital economy, digital services, data flow, platform economy, digital goods, digital services tax, DST, data sovereignty, data governance, data rights, data privacy, GDPR, data protection]
+  - name: Customs & Trade Facilitation
+    keywords: [customs, border, trade facilitation, logistics, supply chain, clearance, trade compliance, port, shipping, freight, single window, rules of origin, harmonization, WCO, customs automation, customs AI, border control]
+  - name: Trade Statistics
+    keywords: [trade statistics, trade data, economic data, forecasting, nowcasting, trade measurement, economic indicators, data analytics, economic analysis, trade in services, balance of payments, national accounts, statistical model, trade forecast]
+  - name: Technical Assistance
+    keywords: [technical assistance, technology transfer, aid for trade, technical cooperation, WTO program, expert advice, advisory, technical support, knowledge transfer, capacity support, trade capacity]
+  - name: Capacity Building
+    keywords: [capacity building, skills training, reskilling, upskilling, digital literacy, workforce development, education, knowledge sharing, professional development, ILO, human capital, training program, learning, AI skills, AI training]
+  - name: Dispute Settlement
+    keywords: [dispute settlement, arbitration, WTO panel, appellate body, anti-dumping, trade remedy, DSB, WTO ruling, trade litigation, countervailing, safeguard, mediation, trade compliance, sanction, retaliatory]
+  - name: Development
+    keywords: [developing countries, Global South, Africa, emerging economies, inequality, digital divide, inclusion, LDC, poverty, development gap, UNCTAD, SDG, aid, low income, least developed, technology gap, emerging markets, access to AI]
+  - name: Legal Affairs
+    keywords: [regulation, compliance, legal framework, EU AI Act, AI Act, legislation, governance, accountability, liability, AI law, legal risk, data protection, GDPR, regulatory framework, responsible AI, trustworthy AI, AI regulator, legal tech, court, lawsuit]
+  - name: AI Adoption Stories
+    keywords: [AI adoption, AI deployment, AI implementation, use case, case study, real-world AI, AI in practice, digital transformation, AI-powered, AI-driven, productivity gains, efficiency, pilot program, enterprise AI, business AI, AI rollout, AI integration, SME, small business, medium enterprise, startup, scale-up, technology adoption, AI tool, company using AI, deployed AI, AI success, AI benefits, AI at work]
+
+research_trend_topics:
+  - name: Large Language Models & Foundation Models
+    keywords: [language model, LLM, transformer, GPT, attention, RLHF, fine-tuning, instruction tuning, alignment, pretraining]
+  - name: AI Safety & Alignment
+    keywords: [safety, alignment, robustness, adversarial, interpretability, explainability, fairness, bias, reward hacking, red-teaming]
+  - name: AI & Economics / Trade
+    keywords: [economic, labor, inequality, productivity, welfare, social, policy, forecast, growth, automation, trade, employment, wage]
+  - name: AI in Science & Healthcare
+    keywords: [protein, genomics, drug discovery, medical imaging, clinical, biology, chemistry, physics simulation, biomedical]
+  - name: Reasoning & Planning
+    keywords: [reasoning, planning, chain-of-thought, logic, mathematics, problem solving, theorem, proof, agent]
+  - name: Multimodal & Generative AI
+    keywords: [multimodal, image generation, diffusion, vision-language, text-to-image, video generation, audio, speech]
+  - name: AI Governance & Society
+    keywords: [governance, regulation, ethics, accountability, society, bias, fairness, civil rights, surveillance, privacy, policy]
+  - name: Efficient AI & Infrastructure
+    keywords: [efficient, compression, pruning, quantization, hardware, inference, training efficiency, edge, latency, compute]
+
+scheduler:
+  interval_minutes: 180
+
+db:
+  path: data/observatory.db
